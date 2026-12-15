@@ -49,15 +49,15 @@ Determinar las causas exactas de la disminución de las ventas de vivienda
 ### Dos comparaciones útiles
 > Por ejemplo: por mes, por comuna, por categoría.
 
-1. 
-2. 
+1. Comparación por periodo: comparar el valor de las ventas inmobiliarias entre enero y octubre de 2025 y el mismo periodo de 2026, para identificar su crecimiento o disminución.
+2. Comparación por municipio: identificar cuáles municipios presentan el mayor y menor valor de ventas, así como su variación entre ambos años.
 
 ### Tres riesgos de calidad
 > ¿Qué podría venir mal en los datos? ¿Qué harías si la fuente falla?
 
-1. 
-2. 
-3. 
+1. Registros duplicados: podrían generar una sobreestimación de las ventas. Para evitarlo, se deben identificar y validar los posibles duplicados antes de realizar los cálculos.
+2. Inconsistencia en los datos: diferencias en los formatos de fechas, valores monetarios, nombres de municipios y tipos de inmueble. Para solucionarlo, se realiza un proceso de limpieza y estandarización de la información.
+3. Datos faltantes o fuente no disponible: la ausencia de información podría afectar los resultados del análisis. Se recomienda conservar una copia de seguridad de la base de datos, validar los registros incompletos y documentar las limitaciones encontradas.
 
 ### Mapa de preguntas
 - ¿Qué pasó?
