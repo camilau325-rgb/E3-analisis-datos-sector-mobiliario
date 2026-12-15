@@ -60,7 +60,7 @@ Determinar las causas exactas de la disminución de las ventas de vivienda
 3. Datos faltantes o fuente no disponible: la ausencia de información podría afectar los resultados del análisis. Se recomienda conservar una copia de seguridad de la base de datos, validar los registros incompletos y documentar las limitaciones encontradas.
 
 ### Mapa de preguntas
-- ¿Qué pasó?
+- ¿Qué pasó? El valor de las ventas inmobiliarias en Medellín disminuyó un 68,04 %, pasando de $7.489,2 millones en 2025 a $2.393,8 millones en 2026.
 - ¿Dónde o cuándo es distinto?
 - ¿Qué recomendaría y con qué límites?
 
